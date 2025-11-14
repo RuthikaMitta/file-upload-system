@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    background: #eef2f7;
+    padding: 40px;
+}
+
+.upload-box {
+    width: 400px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 2px dashed #7f8c8d;
+    text-align: center;
+    border-radius: 12px;
+    background: #fff;
+}
+
+#preview img {
+    width: 200px;
+    display: block;
+    margin: 20px auto;
+}
